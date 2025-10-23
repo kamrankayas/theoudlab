@@ -1,0 +1,13 @@
+Django==5.2.7
+gunicorn
+mysqlclient
+stripe
+django-crispy-forms
+django-storages[boto3]
+boto3
+python-dotenv
+pytest-django
+coverage
+pillow
+crispy-bootstrap5
+django-paypal

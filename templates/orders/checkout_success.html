@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Order Placed!</h2>
+<p>Thank you for your purchase. Your order has been successfully submitted.</p>
+<a href="{% url 'products:list' %}" class="btn btn-primary">Continue Shopping</a>
+{% endblock %}
